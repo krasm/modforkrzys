@@ -1,0 +1,13 @@
+{
+  "itemGroup.examplemodforkrzys": "Example Mod Tab",
+  "block.examplemodforkrzys.example_block": "Example Block",
+  "item.examplemodforkrzys.example_item": "Example Item",
+
+  "examplemodforkrzys.configuration.title": "Example Mod For Krzys Configs",
+  "examplemodforkrzys.configuration.section.examplemodforkrzys.common.toml": "Example Mod For Krzys Configs",
+  "examplemodforkrzys.configuration.section.examplemodforkrzys.common.toml.title": "Example Mod For Krzys Configs",
+  "examplemodforkrzys.configuration.items": "Item List",
+  "examplemodforkrzys.configuration.logDirtBlock": "Log Dirt Block",
+  "examplemodforkrzys.configuration.magicNumberIntroduction": "Magic Number Text",
+  "examplemodforkrzys.configuration.magicNumber": "Magic Number"
+}
